@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e85d4e7f-aea4-446d-b547-dd2b4392b065" name="Changes" comment="testing suite added" />
+    <list default="true" id="e85d4e7f-aea4-446d-b547-dd2b4392b065" name="Changes" comment="testing suite added">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cdFBA/data_types.py" beforeDir="false" afterPath="$PROJECT_DIR$/cdFBA/data_types.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_data_types.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_data_types.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -65,6 +69,65 @@
     <commands />
     <urls />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4651899013489325" />
+      <entry key="MS500" value="3.179347838793241" />
+      <entry key="S2" value="4.84501183398365" />
+      <entry key="S5" value="5.47695468682272" />
+      <entry key="S10" value="5.726835394134946" />
+      <entry key="S30" value="5.906204036376232" />
+      <entry key="S60" value="5.952749260449887" />
+      <entry key="M2" value="5.97628566230319" />
+      <entry key="M5" value="5.99049281214217" />
+      <entry key="M10" value="5.995242822199847" />
+      <entry key="M15" value="5.996827751093333" />
+      <entry key="M30" value="5.998413476870581" />
+      <entry key="H1" value="5.999206638736982" />
+      <entry key="H2" value="5.999603294440252" />
+      <entry key="H4" value="5.999801640987609" />
+      <entry key="D1" value="5.999966939298935" />
+      <entry key="W1" value="5.999995277021505" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4415038921651182" />
+      <entry key="MS500" value="3.1666289545388016" />
+      <entry key="S2" value="4.840025567279102" />
+      <entry key="S5" value="5.474686542451509" />
+      <entry key="S10" value="5.725647097538649" />
+      <entry key="S30" value="5.90579494679582" />
+      <entry key="S60" value="5.952543029004254" />
+      <entry key="M2" value="5.9761821200464205" />
+      <entry key="M5" value="5.990451292241099" />
+      <entry key="M10" value="5.995222045030113" />
+      <entry key="M15" value="5.996813895816433" />
+      <entry key="M30" value="5.998406547315944" />
+      <entry key="H1" value="5.999203173480432" />
+      <entry key="H2" value="5.999601561692146" />
+      <entry key="H4" value="5.999800774583596" />
+      <entry key="D1" value="5.999966794894105" />
+      <entry key="W1" value="5.9999952563921415" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
 }</component>
@@ -73,33 +136,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Python tests.Python tests in dfba.py.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.cdFBA-peristalsis.executor&quot;: &quot;Run&quot;,
-    &quot;Python.composite.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.debug_noteboook.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.dfba.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.dfbalauncher.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.spatial.executor&quot;: &quot;Run&quot;,
-    &quot;Python.utils.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;workbench&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyIntegratedToolsModulesConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Python tests.Python tests in dfba.py.executor": "Debug",
+    "Python.cdFBA-peristalsis.executor": "Run",
+    "Python.composite.executor": "Debug",
+    "Python.debug_noteboook.executor": "Debug",
+    "Python.dfba.executor": "Debug",
+    "Python.dfbalauncher.executor": "Debug",
+    "Python.spatial.executor": "Run",
+    "Python.utils.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "git-widget-placeholder": "workbench",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyIntegratedToolsModulesConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="dfbalauncher" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="cdFBA" />
@@ -116,6 +180,7 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/cdFBA/processes/dfbalauncher.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -136,8 +201,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.29346.308" />
-        <option value="bundled-python-sdk-ca5e2b39c7df-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.308" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.206" />
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
       </set>
     </attachedChunks>
   </component>
@@ -188,15 +253,12 @@
       <workItem from="1767813455367" duration="990000" />
       <workItem from="1771362576536" duration="15977000" />
       <workItem from="1771521551632" duration="23851000" />
-      <workItem from="1785426636853" duration="2013000" />
-    </task>
-    <task id="LOCAL-00027" summary="cleanup">
-      <option name="closed" value="true" />
-      <created>1739903023404</created>
-      <option name="number" value="00027" />
-      <option name="presentableId" value="LOCAL-00027" />
-      <option name="project" value="LOCAL" />
-      <updated>1739903023404</updated>
+      <workItem from="1785426636853" duration="7104000" />
+      <workItem from="1786637086744" duration="6965000" />
+      <workItem from="1788979376155" duration="3550000" />
+      <workItem from="1790103003823" duration="4555000" />
+      <workItem from="1790349289097" duration="6165000" />
+      <workItem from="1796220302855" duration="2398000" />
     </task>
     <task id="LOCAL-00028" summary="license fix in setup.py">
       <option name="closed" value="true" />
@@ -582,7 +644,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785427736346</updated>
     </task>
-    <option name="localTasksCounter" value="76" />
+    <task id="LOCAL-00076" summary="testing suite added">
+      <option name="closed" value="true" />
+      <created>1785428705732</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1785428705732</updated>
+    </task>
+    <option name="localTasksCounter" value="77" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

@@ -32,17 +32,73 @@ def conditional_apply(schema, current, update, key, path):
 
     return applied, merges
 
+def _check_volume(volume, path):
+    if volume is None or volume <= 0:
+        raise ValueError(f"Volumetric volume must be positive at {path}, got {volume}")
+
+
+def _sync_derived(source, derived, source_update, volume, to_concentration, full):
+    """Clamp `source` values at zero and refresh `derived` from them.
+
+    `to_concentration` selects the direction: counts -> concentrations divides
+    by `volume`, concentrations -> counts multiplies by it.
+
+    When `full` is False, only the keys named in `source_update` are touched, so
+    a single-species update costs O(1) instead of O(number of species). The full
+    rebuild is used whenever the key sets could differ (structural `_add`,
+    `_remove` or `_divide` updates, or maps that are already out of sync).
+    """
+    if full:
+        derived = {}
+        keys = list(source)
+    else:
+        keys = source_update
+
+    if to_concentration:
+        for key in keys:
+            if key in source:
+                value = source[key]
+                if value < 0:
+                    source[key] = value = 0.0
+                derived[key] = value / volume
+    else:
+        for key in keys:
+            if key in source:
+                value = source[key]
+                if value < 0:
+                    source[key] = value = 0.0
+                derived[key] = value * volume
+    return derived
+
+
+_STRUCTURAL_KEYS = ('_add', '_remove', '_divide')
+
+
+def _needs_full_sync(source, derived, source_update):
+    if len(source) != len(derived):
+        return True
+    return any(key in source_update for key in _STRUCTURAL_KEYS)
 
 
 def volumetric_update(schema, current, update, path):
-    """applies update to a volumetric type"""
+    """applies update to a volumetric type
+
+    Counts and concentrations are clamped at zero, and the volume must stay
+    positive (a ValueError is raised otherwise).
+    """
     if not "concentrations" in update:
         updated_counts, merges_counts = conditional_apply(schema, current, update, 'counts', path)
         updated_volume, merges_volume = conditional_apply(schema, current, update, 'volume', path)
-        updated_concentrations = {}
+        _check_volume(updated_volume, path)
         merges = merges_volume + merges_counts
-        for key, counts in updated_counts.items():
-            updated_concentrations[key] = counts / updated_volume
+
+        counts_update = update.get('counts') or {}
+        volume_changed = updated_volume != current['volume']
+        full = volume_changed or _needs_full_sync(
+            updated_counts, current['concentrations'], counts_update)
+        updated_concentrations = _sync_derived(
+            updated_counts, current['concentrations'], counts_update,
+            updated_volume, True, full)
 
     else:
         if "volume" in update:
@@ -50,11 +106,16 @@ def volumetric_update(schema, current, update, path):
         if "counts" in update:
             raise ValueError("Cannot apply count and concentration updates at the same time")
 
-        updated_concentrations, merges = conditional_apply(schema, current, update, 'concentrations', path)
         updated_volume = current["volume"]
-        updated_counts = {}
-        for key, concentration in updated_concentrations.items():
-            updated_counts[key] =  updated_volume * concentration
+        _check_volume(updated_volume, path)
+        updated_concentrations, merges = conditional_apply(schema, current, update, 'concentrations', path)
+
+        concentrations_update = update['concentrations'] or {}
+        full = _needs_full_sync(
+            updated_concentrations, current['counts'], concentrations_update)
+        updated_counts = _sync_derived(
+            updated_concentrations, current['counts'], concentrations_update,
+            updated_volume, False, full)
 
     applied = {
         'counts': updated_counts,
